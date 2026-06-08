@@ -10,9 +10,11 @@
 </head>
 <!-- Sumit This sode -->
 <style>
+
+
     body {
-        background-color: rgb(168, 246, 246);
-    }
+        background-color:rgb(106, 235, 235);
+     }
 
     * {
         padding: 0;
@@ -26,7 +28,7 @@
         background-color: black;
         height: 60px;
         display: flex;
-align-items: center;
+        align-items: center;
         color: aliceblue;
     }
 
@@ -52,7 +54,7 @@ align-items: center;
         color: white;
         border-radius: 12px;
         font-family: Verdana, Geneva, Tahoma, sans-serif;
-margin: 23px auto;
+        margin: 23px auto;
         display: flex;
         width: 70%;
         padding: 34px;
@@ -61,6 +63,17 @@ margin: 23px auto;
         background-size: cover;
     }
 
+    @media only screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .nav {
+    flex-direction: column;
+    text-align: center;
+  }
+}
     .bottom {
         background-color: black;
         bottom: 0;
@@ -77,8 +90,9 @@ margin: 23px auto;
 
     #myProgressBar {
         width: 80vw;
-        cursor:pointer;
-}
+        cursor: pointer;
+    }
+
     .icons {
         margin-top: 5px;
     }
@@ -87,8 +101,8 @@ margin: 23px auto;
         cursor: pointer;
         margin: 0 12px;
         padding: 0 0px;
-}
-    
+    }
+
 
     .songItemcontainer {
         margin-top: 74px;
@@ -107,7 +121,7 @@ margin: 23px auto;
         border-radius: 34px;
     }
 
-.songItem img {
+    .songItem img {
 
         width: 43px;
         margin: 0 23 px;
@@ -119,23 +133,34 @@ margin: 23px auto;
         margin: 0 23px;
         padding: 0 12px;
     }
-.songInfo {
-    position: absolute;
-    left:10vw;
-    font-family: Varela, Geneva, Tahoma, sans-serif;
-}
 
-/* .songInfo img{
+    .songInfo {
+        position: absolute;
+        left: 10vw;
+        font-family: Varela, Geneva, Tahoma, sans-serif;
+    }
+
+    @media  screen and (min-width:1060px){
+    
+        .songinfo img{
+            position: fixed;
+            float:left;
+            margin-bottom: 50px;
+        }
+    }
+    
+        
+    .s
+    /* .songInfo img{
     opacity: 0;
     transition:opacity 1s ease-in;
 } */
-
 </style>
 
 <body>
     <nav>
         <ul>
-<li class="brand"> <img src="https://i.pinimg.com/736x/e1/92/4e/e1924e2d71900848f3a411a83b027415.jpg"
+            <li class="brand"> <img src="https://i.pinimg.com/736x/e1/92/4e/e1924e2d71900848f3a411a83b027415.jpg"
                     alt="Spotify">spotify</li>
             <li>Home</li>
             <li>About</li>
@@ -145,61 +170,64 @@ margin: 23px auto;
         <div class="songList">
             <h2> Best of NCS - No Copyright Sounds</h2>
             <div id="songs">
-                
+
                 <div class="songItem">
-                    <img src= "images/1.jpg"  alt="1"   >
-                    
+                    <img src="images/1.jpg" alt="1">
+
                     <span class="songName">Beat Zone</span>
-                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart" style="color:rgb(227, 50, 80); padding: 0 12px; margin: 0 12px;"></i>05:34</span><i
-                            class="far fa-play-circle"></i></span></span>
+                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart"
+                                style="color:rgb(227, 50, 80); padding: 0 12px; margin: 0 12px;"></i>05:34</span>
+                        <i class="far fa-play-circle playSong" data-index="0"></i></span></span>
                 </div>
                 <div class="songItem">
-                    <img src= "images/2.jpg"
-                        alt="1">
+                    <img src="images/2.jpg" alt="1">
                     <span class="songName">Beat Zone</span>
-                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart" style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span><i
-                            class="far fa-play-circle"></i></span></span>
+                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart"
+                                style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span>
+                        <i class="far fa-play-circle playSong" data-index="1"></i>
+                    </span></span>
                 </div>
                 <div class="songItem">
-                    <img src="images/3.jpg" 
-                        alt="1" >
+                    <img src="images/3.jpg" alt="1">
                     <span class="songName">Sound Wave</span>
-                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart" style="color:rgb(227, 50, 80); padding: 0 12px; margin: 0 12px;"></i>05:34</span><i
-                            class="far fa-play-circle"></i></span></span>
+                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart"
+                                style="color:rgb(227, 50, 80); padding: 0 12px; margin: 0 12px;"></i>05:34</span>
+                        <i class="far fa-play-circle playSong" data-index="2"></i></span></span>
                 </div>
                 <div class="songItem">
-                    <img src="images/4.jpg"
-                        alt="1">
-                    <span  class="songName">  Let me love you</span>
-                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart" style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span><i
-                            class="far fa-play-circle"></i></span></span>
+                    <img src="images/4.jpg" alt="1">
+                    <span class="songName"> Let me love you</span>
+                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart"
+                                style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span>
+                                <i class="far fa-play-circle playSong" data-index="3"></i></span></span>
                 </div>
 
                 <div class="songItem">
                     <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/fe529a64193929.5aca8500ba9ab.jpg"
                         alt="1">
-                    <span class="songName">  Let me love you</span>
-                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart" style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span><i
-                            class="far fa-play-circle"></i></span></span>
+                    <span class="songName"> Let me love you</span>
+                    <span class="songlistplay"><span class="timestamp"><i class="fas fa-heart"
+                                style="color:red; padding: 0 12px; margin: 0 12px;"></i>05:34</span>
+                                <i class="far fa-play-circle playSong" data-index="4"></i></span></span>
                 </div>
             </div>
         </div>
         <div class="SongBanner"></div>
     </div>
 
-<div class="bottom">
+    <div class="bottom">
         <input type="range" name="range" id="myProgressBar" min="0" max="100">
         <div class="icons">
             <i class="fas fa-3x fa-fast-backward" id="previous"></i>
             <i class="far fa-3x fa-play-circle" id="masterplay"></i>
             <i class="fas fa-3x fa-fast-forward" id="next"></i>
-           
+
             <audio id="audioElement"></audio>
         </div>
         <div class="songInfo">
             <img src="https://i.gifer.com/5uwq.gif" width="50px" alt="">"Feel the Beat, Live the Rhythm"
-        
-            </div>
+
+        </div>
     </div>
     <script src="script.js"></script>
     <script src="https://kit.fontawesome.com/26504e4a1f.js" crossorigin="anonymous"></script>
@@ -210,64 +238,67 @@ margin: 23px auto;
 <script>
     console.log("welcome to spotify");
 
-let songIndex = 0;
+    let songIndex = 0;
 
-let songs = [
-    { songName: "Barkhare", filePath: "songs/1.mp3", coverPath: "images/1.jpg" },
-    { songName: "Dekho-Dekho", filePath: "songs/2.mp3", coverPath: "images/2.jpg" },
-    { songName: "Nashe se", filePath: "songs/3.mp3", coverPath: "images/3.jpg" },
-    { songName: "Balka", filePath: "songs/4.mp3", coverPath: "images/4.jpg" },
-    { songName: "Rab-Barkahre", filePath: "songs/1.mp3", coverPath: "images/2.jpg" }
-];
+    let songs = [
+        { songName: "Barkhare", filePath: "songs/1.mp3", coverPath: "images/1.jpg" },
+        { songName: "Sayiaraa", filePath: "songs/9.mp3", coverPath: "images/2.jpg" },
+        { songName: "Nashe se", filePath: "songs/3.mp3", coverPath: "images/3.jpg" },
+        { songName: "Nile Ambar", filePath: "songs/11.mp3", coverPath: "images/4.jpg" },
+        { songName: "Roop Zindagi", filePath: "songs/10.mp3", coverPath: "images/2.jpg" }
+    ];
 
-let audioElement = new Audio(songs[songIndex].filePath);
-let masterplay = document.getElementById("masterplay");
-let myProgressBar = document.getElementById("myProgressBar");
-let songItem = Array.from(document.getElementsByClassName("songItem"));
+    let audioElement = new Audio(songs[songIndex].filePath);
+    let masterplay = document.getElementById("masterplay");
+    let myProgressBar = document.getElementById("myProgressBar");
+    let songItem = Array.from(document.getElementsByClassName("songItem"));
 
-songItem.forEach((element, i) => {
-    console.log(element, i);
-    element.getElementsByTagName('img')[0].src = songs[i].coverPath;
-    element.getElementsByClassName("songName")[0].innerText = songs[i].songName;
-});
+    songItem.forEach((element, i) => {
+        console.log(element, i);
+        element.getElementsByTagName('img')[0].src = songs[i].coverPath;
+        element.getElementsByClassName("songName")[0].innerText = songs[i].songName;
+    });
 
-masterplay.addEventListener('click', () => {
-    if (audioElement.paused || audioElement.currentTime <= 0) {
+    masterplay.addEventListener('click', () => {
+        if (audioElement.paused || audioElement.currentTime <= 0) {
+            audioElement.play();
+            masterplay.classList.remove("fa-play-circle");
+            masterplay.classList.add("fa-pause-circle");
+        } else {
+            audioElement.pause();
+            masterplay.classList.remove("fa-pause-circle");
+            masterplay.classList.add("fa-play-circle");
+        }
+    });
+
+    audioElement.addEventListener('timeupdate', () => {
+        let progress = parseInt((audioElement.currentTime / audioElement.duration) * 100);
+        myProgressBar.value = progress;
+    });
+
+    myProgressBar.addEventListener('input', () => {
+        audioElement.currentTime = (myProgressBar.value * audioElement.duration) / 100;
+    });
+
+    next.addEventListener("click", () => {
+        songIndex = (songIndex + 1) % songs.length;
+        audioElement.src = songs[songIndex].filePath;
+        audioElement.currentTime = 0;
         audioElement.play();
         masterplay.classList.remove("fa-play-circle");
         masterplay.classList.add("fa-pause-circle");
-    } else {
-        audioElement.pause();
-        masterplay.classList.remove("fa-pause-circle");
-        masterplay.classList.add("fa-play-circle");
-    }
-});
+    });
 
-audioElement.addEventListener('timeupdate', () => {
-    let progress = parseInt((audioElement.currentTime / audioElement.duration) * 100);
-    myProgressBar.value = progress;
-});
+    previous.addEventListener("click", () => {
+        songIndex = (songIndex - 1 + songs.length) % songs.length;
+        audioElement.src = songs[songIndex].filePath;
+        audioElement.currentTime = 0;
+        audioElement.play();
+        masterplay.classList.remove("fa-play-circle");
+        masterplay.classList.add("fa-pause-circle");
+    });
 
-myProgressBar.addEventListener('input', () => {
-    audioElement.currentTime = (myProgressBar.value * audioElement.duration) / 100;
-});
 
-next.addEventListener("click", () => {
-    songIndex = (songIndex + 1) % songs.length; 
-    audioElement.src = songs[songIndex].filePath;
-    audioElement.currentTime = 0;
-    audioElement.play();
-    masterplay.classList.remove("fa-play-circle");
-    masterplay.classList.add("fa-pause-circle");
-});
 
-previous.addEventListener("click", () => {
-    songIndex = (songIndex - 1 + songs.length) % songs.length;
-    audioElement.src = songs[songIndex].filePath;
-    audioElement.currentTime = 0;
-    audioElement.play();
-    masterplay.classList.remove("fa-play-circle");
-    masterplay.classList.add("fa-pause-circle");
-});
 </script>
 </html>
